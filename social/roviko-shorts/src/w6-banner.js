@@ -22,7 +22,7 @@ const head = el(uiL, { left: 64, top: 330, width: 952, fontFamily: 'Fredoka', fo
 el(uiL, { left: 54, top: 548, width: 972, height: 1060, borderRadius: 52, background: '#fff', boxShadow: '0 2px 4px rgba(22,59,50,.06), 0 30px 70px rgba(22,59,50,.18)' });
 el(uiL, { left: 64, top: 558, width: 952, height: 1040, borderRadius: 44, overflow: 'hidden', background: '#eee' },
   `<img src="${B.src}" style="width:100%;height:100%;object-fit:cover;object-position:50% ${B.pos ?? 50}%;display:block">`);
-if (B.reel) el(uiL, { left: 540 - 70, top: 558 + 520 - 70, width: 140, height: 140, borderRadius: 70, background: 'rgba(22,59,50,.78)', display: 'grid', placeItems: 'center', zIndex: 2 },
+if (B.reel) el(uiL, { left: 540 - 70, top: 558 + (B.play ?? 520) - 70, width: 140, height: 140, borderRadius: 70, background: 'rgba(22,59,50,.78)', display: 'grid', placeItems: 'center', zIndex: 2 },
   `<svg width="60" height="60" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="#fff"/></svg>`);
 el(uiL, { left: 0, top: 1660, width: W, display: 'flex', justifyContent: 'center' },
   `<span style="display:inline-flex;align-items:center;gap:14px;padding:22px 42px;border-radius:999px;background:${C.forest};color:#fff;font-family:Fredoka;font-weight:600;font-size:48px">${B.cta}${glyph('arrow', 44, '#fff')}</span>`);

@@ -1150,5 +1150,77 @@
     null
    ]
   ]
+ },
+ "w6ex-2": {
+  "song": "funkee-monkeee",
+  "end": 82,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    8,
+    null
+   ]
+  ]
+ },
+ "w6ex-3": {
+  "song": "mi-gente",
+  "end": 69,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    24,
+    null
+   ]
+  ]
+ },
+ "w6ex-4": {
+  "song": "ko-games",
+  "end": 67,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    32,
+    null
+   ]
+  ]
+ },
+ "w6ex-5": {
+  "song": "take-this-higher",
+  "end": 60,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    60,
+    null
+   ]
+  ]
+ },
+ "w6ex-6": {
+  "song": "light-it-up-boy",
+  "end": 66,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    16,
+    null
+   ]
+  ]
+ },
+ "w6ex-7": {
+  "song": "upbeat-jazz",
+  "end": 68,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    36,
+    null
+   ]
+  ]
  }
 }

@@ -43,10 +43,10 @@ for d, (slug, day) in DAYS.items():
             if src.exists(): shutil.move(src, fol / f'{pid}.mp4')
             if not (fol / f'{pid}.mp4').exists(): sys.exit(f'missing explainer {pid}')
             covers.append(dict(page='w6-explain.html', query=f'd={d}', t=0.4, w=1080, h=1920, out=str(fol / f'{pid}-cover.jpg')))   # the hook card
-            first, reel, pos = fol / f'{pid}-cover.jpg', True, 47
+            first, reel, pos = fol / f'{pid}-cover.jpg', True, 60   # framed on the map card, play button under the hook
         (fol / 'caption.txt').write_text(POSTS[pid][0] + '\n')
         folders[pid] = fol
-        banners[pid] = dict(day=day, slot=p, time=f'POST {k}/4 · {time}', l1=POSTS[pid][1], l2=POSTS[pid][2], reel=reel, pos=pos, cta=CTA[p],
+        banners[pid] = dict(day=day, slot=p, time=f'POST {k}/4 · {time}', l1=POSTS[pid][1], l2=POSTS[pid][2], reel=reel, pos=pos, play=712, cta=CTA[p],
                             src='../' + str(first.relative_to(ROOT.parent)))
 shutil.rmtree(tmp)
 (ROOT / 'build' / '_covers.json').write_text(json.dumps(covers)); run('node', 'build/w2-shots.mjs', 'build/_covers.json')
