@@ -4,10 +4,11 @@
   the country's shape filled with its flag, the name and one fact · 16 your score, and the passport in the app.
   Rendered by build/w5-gtf.mjs. Facts: data/w5.js.
 */
-// @scripts data/w5.js lib/ios.js lib/flagratio.js
-const D = +(Q.get('d') || 1), N = +(Q.get('n') || 1), DAY = W5.gtf[D], W = 1080, H = 1350;
+// @scripts data/w5.js data/w6.js lib/ios.js lib/flagratio.js
+const WD = window['W' + (Q.get('w') || 5)];   // ?w=6: week 6, data/w6.js
+const D = +(Q.get('d') || 1), N = +(Q.get('n') || 1), DAY = WD.gtf[D], W = 1080, H = 1350;
 S(document.body, { width: W, height: H }); S(stage, { width: W, height: H, overflow: 'hidden' });
-const FLAG_ONLY = new Set(['PRT', 'MLT', 'SMR', 'VAT', 'GRD', 'ECU', 'MHL', 'SLB', 'TON', 'KIR', 'VUT', 'PNG']);
+const FLAG_ONLY = new Set(['JPN', 'MYS', 'PRT', 'MLT', 'SMR', 'VAT', 'GRD', 'ECU', 'MHL', 'SLB', 'TON', 'KIR', 'VUT', 'PNG', 'MCO', 'LIE', 'AND', 'MDV']);
 const PAPER = '#F4EFE1', DARKC = C.forest, STAMP = C.green, GOLDD = '#E9C46A';
 const uiL = el(stage, { width: W, height: H, zIndex: 20 });
 const LVL = { EASY: IOS.green, MEDIUM: IOS.orange, HARD: IOS.red, LEGEND: '#5E2BB8' }[DAY.level];
@@ -42,7 +43,7 @@ function stamp(cx, cy, R) {
   const t1 = svgEl(g, 'text', { 'font-family': 'Fredoka', 'font-weight': 600, 'font-size': fs, 'letter-spacing': '6', fill: STAMP, 'text-anchor': 'middle' });
   svgEl(t1, 'textPath', { href: '#arcTop', startOffset: '50%' }).textContent = name;
   const t2 = svgEl(g, 'text', { 'font-family': 'Fredoka', 'font-weight': 600, 'font-size': 40, 'letter-spacing': '8', fill: STAMP, 'text-anchor': 'middle' });
-  svgEl(t2, 'textPath', { href: '#arcBot', startOffset: '50%' }).textContent = `★  ${W5.dates[D]}  ★`;
+  svgEl(t2, 'textPath', { href: '#arcBot', startOffset: '50%' }).textContent = `★  ${WD.dates[D]}  ★`;
   // countries whose outline doesn't read at this size (far-off islands, tiny or scattered): the flag itself, in the stamp
   if (FLAG_ONLY.has(F[0])) {
     const fh = Math.min(230, 380 / FRATIO[F[1]]);

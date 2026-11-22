@@ -7,7 +7,7 @@ page.on('pageerror', e => console.error('ERR', e.message));
 for (const d of days.length ? days : [1, 2, 3, 4, 5, 6, 7]) {
   mkdirSync(`${out}/gtf${d}`, { recursive: true });
   for (let n = 1; n <= 16; n++) {
-    await page.goto(pathToFileURL(resolve('w5-gtf.html')).href + `?d=${d}&n=${n}`); await page.evaluate(() => window.filmReady);
+    await page.goto(pathToFileURL(resolve('w5-gtf.html')).href + `?d=${d}&n=${n}&w=${process.env.W || 5}`); await page.evaluate(() => window.filmReady);
     await page.screenshot({ path: `${out}/gtf${d}/${String(n).padStart(2, '0')}.png` });
   }
   console.log('gtf' + d);

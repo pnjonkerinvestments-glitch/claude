@@ -4,7 +4,7 @@
   2 the answers and how to tell, 3 magnifiers on the detail, 4 one fact, 5 which twins next. halloween: Saturday's post 5, real
   places with scary names. Rendered by build/w2-car.mjs. Areas: roviko.app data.
 */
-// @scripts data/w3.js data/w4.js data/w5.js lib/ios.js lib/flagratio.js
+// @scripts data/w3.js data/w4.js data/w5.js data/w6.js lib/ios.js lib/flagratio.js
 const id = Q.get('id') || 'twins1-1', [post, nStr] = id.split('-'), N = +nStr;
 const W = 1080, H = 1350, DARK = post === 'halloween';
 const WK = +(Q.get('w') || 2);   // ?w=3 and on: later weeks, data/w3.js, data/w4.js, data/w5.js
