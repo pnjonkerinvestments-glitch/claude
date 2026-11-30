@@ -61,7 +61,7 @@ function ringPath(ring, P, cull = -0.35) {
 const countryPath = (id, P) => GEO[id].map(poly => poly.map(r => ringPath(r, P)).join('')).join('');
 // the country's own centre: the bounding box of its largest polygon, and everything within 12 degrees of it
 // (fewer for a few countries whose far-off islands would pull the centre into the sea)
-const NEAR_DEG = { PRT: 4, ESP: 6 };
+const NEAR_DEG = { PRT: 4, ESP: 6, MUS: 2, NOR: 9 };
 function centreOf(id) {
   const polys = GEO[id];
   const area = poly => { const r = poly[0]; let a = 0; for (let i = 0; i < r.length; i++) { const [x1, y1] = r[i], [x2, y2] = r[(i + 1) % r.length]; a += x1 * y2 - x2 * y1; } return Math.abs(a); };
