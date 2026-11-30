@@ -1,0 +1,408 @@
+{
+ "loudness_lufs": -14.0,
+ "true_peak_dbfs": -1.2,
+ "normalization_type": "static gain + true-peak limiter",
+ "music_gain_db": -3.0,
+ "events": [
+  {
+   "t": 0.01,
+   "beat": 0.02,
+   "sfx": "boom",
+   "rate": 1.0,
+   "start_s": -0.0238,
+   "peak_lands_at_s": 0.01,
+   "bed_db": -34.0,
+   "gain_db": -12.4
+  },
+  {
+   "t": 6.822,
+   "beat": 13.688,
+   "sfx": "swoosh",
+   "rate": 1.0,
+   "start_s": 6.7812,
+   "peak_lands_at_s": 6.822,
+   "bed_db": -28.9,
+   "gain_db": -16.1
+  },
+  {
+   "t": 7.372,
+   "beat": 14.791,
+   "sfx": "pop",
+   "rate": 1,
+   "start_s": 7.366,
+   "peak_lands_at_s": 7.372,
+   "bed_db": -27.3,
+   "gain_db": -21.3
+  },
+  {
+   "t": 7.722,
+   "beat": 15.493,
+   "sfx": "tap",
+   "rate": 1.0,
+   "start_s": 7.7079,
+   "peak_lands_at_s": 7.722,
+   "bed_db": -27.9,
+   "gain_db": -15.1
+  },
+  {
+   "t": 7.522,
+   "beat": 15.092,
+   "sfx": "pin",
+   "rate": 1.0,
+   "start_s": 7.4506,
+   "peak_lands_at_s": 7.522,
+   "bed_db": -27.2,
+   "gain_db": -10.8
+  },
+  {
+   "t": 13.701,
+   "beat": 27.49,
+   "sfx": "swoosh",
+   "rate": 1.0,
+   "start_s": 13.6602,
+   "peak_lands_at_s": 13.701,
+   "bed_db": -25.5,
+   "gain_db": -12.7
+  },
+  {
+   "t": 14.601,
+   "beat": 29.295,
+   "sfx": "tap",
+   "rate": 1.0,
+   "start_s": 14.5869,
+   "peak_lands_at_s": 14.601,
+   "bed_db": -24.5,
+   "gain_db": -11.7
+  },
+  {
+   "t": 14.901,
+   "beat": 29.897,
+   "sfx": "tap",
+   "rate": 1.0,
+   "start_s": 14.8869,
+   "peak_lands_at_s": 14.901,
+   "bed_db": -24.3,
+   "gain_db": -11.4
+  },
+  {
+   "t": 14.401,
+   "beat": 28.894,
+   "sfx": "pin",
+   "rate": 1.0,
+   "start_s": 14.3296,
+   "peak_lands_at_s": 14.401,
+   "bed_db": -26.0,
+   "gain_db": -9.6
+  },
+  {
+   "t": 14.601,
+   "beat": 29.295,
+   "sfx": "tick",
+   "rate": 1,
+   "start_s": 14.587,
+   "peak_lands_at_s": 14.601,
+   "bed_db": -24.5,
+   "gain_db": -16.1
+  },
+  {
+   "t": 14.711,
+   "beat": 29.516,
+   "sfx": "tick",
+   "rate": 1.04,
+   "start_s": 14.6975,
+   "peak_lands_at_s": 14.711,
+   "bed_db": -23.3,
+   "gain_db": -15.1
+  },
+  {
+   "t": 14.821,
+   "beat": 29.737,
+   "sfx": "tick",
+   "rate": 1.08,
+   "start_s": 14.808,
+   "peak_lands_at_s": 14.821,
+   "bed_db": -23.5,
+   "gain_db": -15.5
+  },
+  {
+   "t": 14.931,
+   "beat": 29.958,
+   "sfx": "tick",
+   "rate": 1.12,
+   "start_s": 14.9185,
+   "peak_lands_at_s": 14.931,
+   "bed_db": -24.0,
+   "gain_db": -16.1
+  },
+  {
+   "t": 15.041,
+   "beat": 30.178,
+   "sfx": "tick",
+   "rate": 1.16,
+   "start_s": 15.0289,
+   "peak_lands_at_s": 15.041,
+   "bed_db": -24.2,
+   "gain_db": -16.4
+  },
+  {
+   "t": 15.151,
+   "beat": 30.399,
+   "sfx": "tick",
+   "rate": 1.2,
+   "start_s": 15.1393,
+   "peak_lands_at_s": 15.151,
+   "bed_db": -25.9,
+   "gain_db": -18.1
+  },
+  {
+   "t": 15.261,
+   "beat": 30.62,
+   "sfx": "tick",
+   "rate": 1.24,
+   "start_s": 15.2497,
+   "peak_lands_at_s": 15.261,
+   "bed_db": -25.9,
+   "gain_db": -18.2
+  },
+  {
+   "t": 15.371,
+   "beat": 30.84,
+   "sfx": "tick",
+   "rate": 1.28,
+   "start_s": 15.3601,
+   "peak_lands_at_s": 15.371,
+   "bed_db": -27.8,
+   "gain_db": -20.2
+  },
+  {
+   "t": 15.481,
+   "beat": 31.061,
+   "sfx": "tick",
+   "rate": 1.32,
+   "start_s": 15.4704,
+   "peak_lands_at_s": 15.481,
+   "bed_db": -26.6,
+   "gain_db": -18.9
+  },
+  {
+   "t": 15.651,
+   "beat": 31.402,
+   "sfx": "kaching",
+   "rate": 1.0,
+   "start_s": 15.564,
+   "peak_lands_at_s": 15.651,
+   "bed_db": -26.3,
+   "gain_db": -9.5
+  },
+  {
+   "t": 20.101,
+   "beat": 40.331,
+   "sfx": "swoosh",
+   "rate": 1.0,
+   "start_s": 20.0602,
+   "peak_lands_at_s": 20.101,
+   "bed_db": -23.4,
+   "gain_db": -10.7
+  },
+  {
+   "t": 21.001,
+   "beat": 42.136,
+   "sfx": "tap",
+   "rate": 1.0,
+   "start_s": 20.9869,
+   "peak_lands_at_s": 21.001,
+   "bed_db": -23.7,
+   "gain_db": -10.9
+  },
+  {
+   "t": 21.301,
+   "beat": 42.738,
+   "sfx": "tap",
+   "rate": 1.0,
+   "start_s": 21.2869,
+   "peak_lands_at_s": 21.301,
+   "bed_db": -23.8,
+   "gain_db": -11.0
+  },
+  {
+   "t": 20.801,
+   "beat": 41.735,
+   "sfx": "pin",
+   "rate": 1.0,
+   "start_s": 20.7296,
+   "peak_lands_at_s": 20.801,
+   "bed_db": -23.8,
+   "gain_db": -7.4
+  },
+  {
+   "t": 20.151,
+   "beat": 40.431,
+   "sfx": "scratch",
+   "rate": 1.0,
+   "start_s": 20.1332,
+   "peak_lands_at_s": 20.151,
+   "bed_db": -23.8,
+   "gain_db": -6.2
+  },
+  {
+   "t": 32.435,
+   "beat": 65.078,
+   "sfx": "swoosh",
+   "rate": 1.0,
+   "start_s": 32.3942,
+   "peak_lands_at_s": 32.435,
+   "bed_db": -28.2,
+   "gain_db": -15.4
+  },
+  {
+   "t": 32.985,
+   "beat": 66.181,
+   "sfx": "pop",
+   "rate": 1,
+   "start_s": 32.979,
+   "peak_lands_at_s": 32.985,
+   "bed_db": -27.3,
+   "gain_db": -21.4
+  },
+  {
+   "t": 33.335,
+   "beat": 66.883,
+   "sfx": "tick",
+   "rate": 1,
+   "start_s": 33.321,
+   "peak_lands_at_s": 33.335,
+   "bed_db": -26.5,
+   "gain_db": -18.1
+  },
+  {
+   "t": 33.445,
+   "beat": 67.104,
+   "sfx": "tick",
+   "rate": 1.04,
+   "start_s": 33.4315,
+   "peak_lands_at_s": 33.445,
+   "bed_db": -26.0,
+   "gain_db": -17.7
+  },
+  {
+   "t": 33.555,
+   "beat": 67.325,
+   "sfx": "tick",
+   "rate": 1.08,
+   "start_s": 33.542,
+   "peak_lands_at_s": 33.555,
+   "bed_db": -24.9,
+   "gain_db": -16.9
+  },
+  {
+   "t": 33.665,
+   "beat": 67.545,
+   "sfx": "tick",
+   "rate": 1.12,
+   "start_s": 33.6525,
+   "peak_lands_at_s": 33.665,
+   "bed_db": -25.7,
+   "gain_db": -17.8
+  },
+  {
+   "t": 33.775,
+   "beat": 67.766,
+   "sfx": "tick",
+   "rate": 1.16,
+   "start_s": 33.7629,
+   "peak_lands_at_s": 33.775,
+   "bed_db": -25.3,
+   "gain_db": -17.5
+  },
+  {
+   "t": 33.885,
+   "beat": 67.987,
+   "sfx": "tick",
+   "rate": 1.2,
+   "start_s": 33.8733,
+   "peak_lands_at_s": 33.885,
+   "bed_db": -26.3,
+   "gain_db": -18.5
+  },
+  {
+   "t": 33.995,
+   "beat": 68.208,
+   "sfx": "tick",
+   "rate": 1.24,
+   "start_s": 33.9837,
+   "peak_lands_at_s": 33.995,
+   "bed_db": -25.5,
+   "gain_db": -17.8
+  },
+  {
+   "t": 34.105,
+   "beat": 68.428,
+   "sfx": "tick",
+   "rate": 1.28,
+   "start_s": 34.0941,
+   "peak_lands_at_s": 34.105,
+   "bed_db": -26.2,
+   "gain_db": -18.5
+  },
+  {
+   "t": 34.215,
+   "beat": 68.649,
+   "sfx": "tick",
+   "rate": 1.32,
+   "start_s": 34.2044,
+   "peak_lands_at_s": 34.215,
+   "bed_db": -26.7,
+   "gain_db": -19.0
+  },
+  {
+   "t": 34.385,
+   "beat": 68.99,
+   "sfx": "kaching",
+   "rate": 1.0,
+   "start_s": 34.298,
+   "peak_lands_at_s": 34.385,
+   "bed_db": -29.1,
+   "gain_db": -12.4
+  },
+  {
+   "t": 32.785,
+   "beat": 65.78,
+   "sfx": "impactbig",
+   "rate": 1.0,
+   "start_s": 32.7105,
+   "peak_lands_at_s": 32.785,
+   "bed_db": -28.4,
+   "gain_db": -11.6
+  },
+  {
+   "t": 32.885,
+   "beat": 65.98,
+   "sfx": "sparkle",
+   "rate": 1.0,
+   "start_s": 32.4894,
+   "peak_lands_at_s": 32.885,
+   "bed_db": -29.5,
+   "gain_db": -18.8
+  },
+  {
+   "t": 36.773,
+   "beat": 73.781,
+   "sfx": "swoosh",
+   "rate": 1.0,
+   "start_s": 36.7322,
+   "peak_lands_at_s": 36.773,
+   "bed_db": -28.4,
+   "gain_db": -15.7
+  },
+  {
+   "t": 36.973,
+   "beat": 74.183,
+   "sfx": "levelup2",
+   "rate": 1.0,
+   "start_s": 35.3598,
+   "peak_lands_at_s": 36.973,
+   "bed_db": -27.4,
+   "gain_db": -14.5
+  }
+ ]
+}
