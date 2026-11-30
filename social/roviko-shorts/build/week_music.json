@@ -1222,5 +1222,17 @@
     null
    ]
   ]
+ },
+ "w7ex-1": {
+  "song": "funkee-monkeee",
+  "end": 82,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    8,
+    null
+   ]
+  ]
  }
 }
