@@ -1234,5 +1234,77 @@
     null
    ]
   ]
+ },
+ "w7ex-2": {
+  "song": "mi-gente",
+  "end": 86,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    24,
+    null
+   ]
+  ]
+ },
+ "w7ex-3": {
+  "song": "ko-games",
+  "end": 75,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    32,
+    null
+   ]
+  ]
+ },
+ "w7ex-4": {
+  "song": "take-this-higher",
+  "end": 90,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    60,
+    null
+   ]
+  ]
+ },
+ "w7ex-5": {
+  "song": "light-it-up-boy",
+  "end": 58,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    16,
+    null
+   ]
+  ]
+ },
+ "w7ex-6": {
+  "song": "upbeat-jazz",
+  "end": 67,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    36,
+    null
+   ]
+  ]
+ },
+ "w7ex-7": {
+  "song": "games-worldbeat",
+  "end": 73,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    0,
+    null
+   ]
+  ]
  }
 }
