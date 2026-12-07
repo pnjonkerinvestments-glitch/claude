@@ -4,11 +4,11 @@
   the country's shape filled with its flag, the name and one fact · 16 your score, and the passport in the app.
   Rendered by build/w5-gtf.mjs. Facts: data/w5.js.
 */
-// @scripts data/w5.js data/w6.js data/w7.js lib/ios.js lib/flagratio.js
+// @scripts data/w5.js data/w6.js data/w7.js data/w8.js lib/ios.js lib/flagratio.js
 const WD = window['W' + (Q.get('w') || 5)];   // ?w=6: week 6, data/w6.js
 const D = +(Q.get('d') || 1), N = +(Q.get('n') || 1), DAY = WD.gtf[D], W = 1080, H = 1350;
 S(document.body, { width: W, height: H }); S(stage, { width: W, height: H, overflow: 'hidden' });
-const FLAG_ONLY = new Set(['JPN', 'MYS', 'PRT', 'MLT', 'SMR', 'VAT', 'GRD', 'ECU', 'MHL', 'SLB', 'TON', 'KIR', 'VUT', 'PNG', 'MCO', 'LIE', 'AND', 'MDV', 'SGP', 'CPV', 'TTO', 'BHS', 'LCA', 'KNA', 'WSM', 'MUS', 'SYC', 'STP']);
+const FLAG_ONLY = new Set(['JPN', 'MYS', 'PRT', 'MLT', 'SMR', 'VAT', 'GRD', 'ECU', 'MHL', 'SLB', 'TON', 'KIR', 'VUT', 'PNG', 'MCO', 'LIE', 'AND', 'MDV', 'SGP', 'CPV', 'TTO', 'BHS', 'LCA', 'KNA', 'WSM', 'MUS', 'SYC', 'STP', 'FJI', 'FSM', 'PLW', 'TUV', 'ATG', 'VCT', 'COM', 'BHR', 'GNQ']);
 const PAPER = '#F4EFE1', DARKC = C.forest, STAMP = C.green, GOLDD = '#E9C46A';
 const uiL = el(stage, { width: W, height: H, zIndex: 20 });
 const LVL = { EASY: IOS.green, MEDIUM: IOS.orange, HARD: IOS.red, LEGEND: '#5E2BB8' }[DAY.level];
