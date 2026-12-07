@@ -95,6 +95,9 @@ Sources: [quso.ai: video length 2026](https://quso.ai/blog/social-media-video-le
 curl -L https://assets.mixkit.co/music/1140/1140.mp3 -o audio/music/mixkit-funkee-monkeee.mp3
 curl -L https://assets.mixkit.co/music/1012/1012.mp3 -o audio/music/mixkit-take-this-higher.mp3
 curl -L https://assets.mixkit.co/music/837/837.mp3 -o audio/music/mixkit-life-is-a-dream.mp3
+# the songs under the weekly explainers (weeks 5-8), same licence; the beat grids are in audio/music/beatgrid-<name>.json
+for p in bob:824 fun-and-games:6 aerobic-fashion:327 mi-gente:284 light-it-up-boy:849 upbeat-jazz:644 games-worldbeat:466; do
+  curl -L https://assets.mixkit.co/music/${p##*:}/${p##*:}.mp3 -o audio/music/mixkit-${p%%:*}.mp3; done
 for s in funkee-monkeee take-this-higher life-is-a-dream; do
   python3 ../roviko-launch-film/build/analyze_music.py audio/music/mixkit-$s.mp3 && mv audio/music/beatgrid.json audio/music/beatgrid-$s.json; done
 python3 build/sfx.py

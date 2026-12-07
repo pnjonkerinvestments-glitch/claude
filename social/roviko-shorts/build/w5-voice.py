@@ -30,7 +30,7 @@ const X = window["W" + process.argv[1] + "EX"], r = {}; for (const d in X) r[d] 
     cwd=ROOT, check=True, capture_output=True, text=True).stdout)
 
 # a few words the phonemiser reads better when spelled the way they're said
-SAY = [(r'Diomede', 'Dyomeed'), (r'Kashgar', 'Kashgar'), (r'Liechtenstein', 'Liktenstine'), (r'Hispaniola', 'Hispan-yola'), (r'Türkiye', 'Turkiyeh'), (r'São Tomé', 'Sao Tomay'), (r'Mileștii Mici', 'Mileshtee Meechee'), (r'Cayambe', 'Kai-yambay'), (r'Kiribati', 'Kiribass'), (r'Utqiagvik', 'Oot-kee-ahg-vik'), (r'Baarle', 'Barluh'), (r'Reno\b', 'Reeno')]
+SAY = [(r'Diomede', 'Dyomeed'), (r'Kashgar', 'Kashgar'), (r'Liechtenstein', 'Liktenstine'), (r'Hispaniola', 'Hispan-yola'), (r'Türkiye', 'Turkiyeh'), (r'São Tomé', 'Sao Tomay'), (r'Mileștii Mici', 'Mileshtee Meechee'), (r'Cayambe', 'Kai-yambay'), (r'Kiribati', 'Kiribass'), (r'Utqiagvik', 'Oot-kee-ahg-vik'), (r'Baarle', 'Barluh'), (r'Reno\b', 'Reeno'), (r'Lesotho', 'Leh-soo-too'), (r'Ceuta', 'Thay-oota'), (r'Melilla', 'Meh-lee-ya')]
 def spoken(t):
     for a, b in SAY: t = re.sub(a, b, t)
     return t
