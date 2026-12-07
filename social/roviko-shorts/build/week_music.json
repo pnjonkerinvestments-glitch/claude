@@ -1318,5 +1318,29 @@
     null
    ]
   ]
+ },
+ "w8ex-2": {
+  "song": "fun-and-games",
+  "end": 53,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    0,
+    null
+   ]
+  ]
+ },
+ "w8ex-3": {
+  "song": "life-is-a-dream",
+  "end": 76,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    0,
+    null
+   ]
+  ]
  }
 }
