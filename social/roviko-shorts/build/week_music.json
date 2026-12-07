@@ -1342,5 +1342,53 @@
     null
    ]
   ]
+ },
+ "w8ex-4": {
+  "song": "aerobic-fashion",
+  "end": 66,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    0,
+    null
+   ]
+  ]
+ },
+ "w8ex-5": {
+  "song": "mi-gente",
+  "end": 58,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    24,
+    null
+   ]
+  ]
+ },
+ "w8ex-6": {
+  "song": "light-it-up-boy",
+  "end": 59,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    16,
+    null
+   ]
+  ]
+ },
+ "w8ex-7": {
+  "song": "upbeat-jazz",
+  "end": 49,
+  "fade": 1.2,
+  "pieces": [
+   [
+    0,
+    36,
+    null
+   ]
+  ]
  }
 }
